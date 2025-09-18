@@ -18,7 +18,7 @@ import { VideoMadeInReact } from "./VideoMadeInReact";
 import { FlipVideo } from "./Flipbook/FlipVideo";
 import { ForwardsDataDriven } from "./DataDriven/ForwardsDataDriven";
 
-const audio = staticFile("/audio.wav");
+const audio = staticFile("/audio_clean.wav");
 
 export const Remotion = () => {
   return (
